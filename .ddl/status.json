@@ -1,0 +1,814 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "schema_version": "repo-status.v1",
+  "generated_at": "2026-12-01T22:03:16.241627677+00:00",
+  "header": "Repo status record — produced by ddl (ddl status --refresh); the generated_at timestamp is the write stamp of this record, and this file (.ddl/status.json) is the single source of truth for repo status. Hand-written status documents are not authoritative.",
+  "data": {
+    "feeds": [
+      {
+        "name": "podras",
+        "observed_at": "2026-12-01T22:03:14.154817984+00:00",
+        "staleness": "stale",
+        "payload": {
+          "cli_version": "0.3.1",
+          "data": {
+            "as_of": "2026-12-01",
+            "blocked": [
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.1"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya record gates: hooks, CI parity, record-lag"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.5"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya publication: generated dossier in docs + link check"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.6"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [
+                  "vampiro-z0a"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-9mf",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement property tests (no Hegel)"
+              }
+            ],
+            "curation": {
+              "confirmed_at": null,
+              "updated_at": "2026-11-18T21:12:08.788748788Z"
+            },
+            "focus": [],
+            "generated_at": "2026-12-01T22:03:14.097010011Z",
+            "head_sha": "931e957270012ee6f035f577c1f51544c0803ec1",
+            "health": {
+              "basis": "signals",
+              "owner": null,
+              "reason": "orphan_commits: 19 commits in the 14-day window link no tracker id or open work-item path: 02755fa94529ea620f176a06d6f5e526c5a4a0c1 (chore(gate): adopt pre-existing findings into pretender ledger (fleet pretender 0.13.0 metric fix)); 164db7746babd3c833b31361ce1563bea54caaa6 (chore(openspec): adopt the 2.1 artifact layout); 1c58864024406ca2c8b62af84409fd2f9f76465e (chore(deps): bump genesis-vibes from 0.13.2 to 0.13.4 (#57)); 599e9fa8112a1b12892250aaa638ebbd2f61a2e2 (docs: wire release page into book SUMMARY + link ecosystem landing (DDL-1db)); 63e11ea94c75d70167ff5b80fcc5b3f73793c872 (gates: adopt the declared-backlog ratchet for ah check); 7402bf125c58d4ec375c673b48153736237ddca1 (Merge pull request #55 from charly-vibes/docs/fleet-standard-s6-s7); 7edab3ce92ac6e24b3f3bb39626a2a686434b53f (docs: regenerate SUMMARY and roadmap pages with the new context source); 931e957270012ee6f035f577c1f51544c0803ec1 (feat(release): attach wild contract bundle to releases (bd wild-u54)); ae4f0df53718a000c2c0169630d2ed57da5cadc4 (docs: build the project-context page from config.yaml); b1f93091d41816e9de3494b44b0cabd58efffa0f (beads: close the gate tickets); b8cf3df7bf4538e4c336bc8afe546c2541cf029d (chore: dogfood podras — managed block, curation scaffold, committed brief); c11b06b5c16df58052900bbca8f3283f5623b3fb (Merge pull request #60 from charly-vibes/chore/release-0.6.2-changelog); cf6be93d59f0b54a52cf8dd8f66aaeb354a38259 (Merge pull request #59 from charly-vibes/fix/ci-planning-gate); d9f7d6796ed8990196e6a496c2edab496117b5d4 (chore(gates): render the managed gate blocks from .ddl/config.toml); dbc331a7807482568fcc58ad5c8d385822555e19 (chore(openspec): migrate project.md into config.yaml; pin 2.1.0); e8430714da94950cdb4bc154464b61f7e12ef0a4 (beads: gate the filed tickets under the approval issue); fa5649013953f23dc19cdce0290942a3ea4d8a92 (chore(deps): bump clap_complete from 4.6.11 to 4.6.12 (#58)); fe3d325d61d43cd6b8e624aaab5ae5b9a0f54732 (docs(changelog): 0.6.2 maintenance entry + backfill 0.6.1); ff31c2301ac22231bd2fad16c9c13a52baeb48b4 (chore(deps): bump clap from 4.6.7 to 4.6.9 (#56))",
+              "signals": [
+                {
+                  "kind": "orphan_commits",
+                  "reason": "19 commits in the 14-day window link no tracker id or open work-item path: 02755fa94529ea620f176a06d6f5e526c5a4a0c1 (chore(gate): adopt pre-existing findings into pretender ledger (fleet pretender 0.13.0 metric fix)); 164db7746babd3c833b31361ce1563bea54caaa6 (chore(openspec): adopt the 2.1 artifact layout); 1c58864024406ca2c8b62af84409fd2f9f76465e (chore(deps): bump genesis-vibes from 0.13.2 to 0.13.4 (#57)); 599e9fa8112a1b12892250aaa638ebbd2f61a2e2 (docs: wire release page into book SUMMARY + link ecosystem landing (DDL-1db)); 63e11ea94c75d70167ff5b80fcc5b3f73793c872 (gates: adopt the declared-backlog ratchet for ah check); 7402bf125c58d4ec375c673b48153736237ddca1 (Merge pull request #55 from charly-vibes/docs/fleet-standard-s6-s7); 7edab3ce92ac6e24b3f3bb39626a2a686434b53f (docs: regenerate SUMMARY and roadmap pages with the new context source); 931e957270012ee6f035f577c1f51544c0803ec1 (feat(release): attach wild contract bundle to releases (bd wild-u54)); ae4f0df53718a000c2c0169630d2ed57da5cadc4 (docs: build the project-context page from config.yaml); b1f93091d41816e9de3494b44b0cabd58efffa0f (beads: close the gate tickets); b8cf3df7bf4538e4c336bc8afe546c2541cf029d (chore: dogfood podras — managed block, curation scaffold, committed brief); c11b06b5c16df58052900bbca8f3283f5623b3fb (Merge pull request #60 from charly-vibes/chore/release-0.6.2-changelog); cf6be93d59f0b54a52cf8dd8f66aaeb354a38259 (Merge pull request #59 from charly-vibes/fix/ci-planning-gate); d9f7d6796ed8990196e6a496c2edab496117b5d4 (chore(gates): render the managed gate blocks from .ddl/config.toml); dbc331a7807482568fcc58ad5c8d385822555e19 (chore(openspec): migrate project.md into config.yaml; pin 2.1.0); e8430714da94950cdb4bc154464b61f7e12ef0a4 (beads: gate the filed tickets under the approval issue); fa5649013953f23dc19cdce0290942a3ea4d8a92 (chore(deps): bump clap_complete from 4.6.11 to 4.6.12 (#58)); fe3d325d61d43cd6b8e624aaab5ae5b9a0f54732 (docs(changelog): 0.6.2 maintenance entry + backfill 0.6.1); ff31c2301ac22231bd2fad16c9c13a52baeb48b4 (chore(deps): bump clap from 4.6.7 to 4.6.9 (#56))"
+                }
+              ],
+              "status": "amber"
+            },
+            "in_flight": [
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-0bt",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Adopt kaya: research record as the single source of truth"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.1"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya record gates: hooks, CI parity, record-lag"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.5"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya publication: generated dossier in docs + link check"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "vampiro-0bt.6"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-5vr",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [
+                  "vampiro-z0a"
+                ],
+                "confirmed_at": null,
+                "id": "vampiro-9mf",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement property tests (no Hegel)"
+              },
+              {
+                "age_days": 4,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-uiu",
+                "priority": 1,
+                "reason": null,
+                "status": "in_progress",
+                "title": "P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-z0a",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-3h9",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Declare [tests] for 82 stub contract TOMLs (ah check no-tests-declared)"
+              },
+              {
+                "age_days": 4,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-mzw",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Pretender skew recurrence: local 0.10→0.13 false-fails ddl-pretender-gate vs 0.10.0 baseline"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-052",
+                "priority": 3,
+                "reason": null,
+                "status": "open",
+                "title": "Migrate to syn 3.x (Dependabot PR #16 closed — source-breaking)"
+              }
+            ],
+            "needs_retriage": [],
+            "next": [
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-0bt",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Adopt kaya: research record as the single source of truth"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-0bt.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-5vr",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-z0a",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              },
+              {
+                "age_days": 29,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "vampiro-3h9",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Declare [tests] for 82 stub contract TOMLs (ah check no-tests-declared)"
+              }
+            ],
+            "parked": [],
+            "purpose_lite": null,
+            "recent": [
+              {
+                "committed_at": "2026-11-27T22:30:56Z",
+                "outcome": null,
+                "sha": "931e957270012ee6f035f577c1f51544c0803ec1",
+                "subject": "feat(release): attach wild contract bundle to releases (bd wild-u54)"
+              },
+              {
+                "committed_at": "2026-11-27T18:55:48Z",
+                "outcome": null,
+                "sha": "02755fa94529ea620f176a06d6f5e526c5a4a0c1",
+                "subject": "chore(gate): adopt pre-existing findings into pretender ledger (fleet pretender 0.13.0 metric fix)"
+              },
+              {
+                "committed_at": "2026-11-27T15:07:41Z",
+                "outcome": null,
+                "sha": "5f4c43d9c2119074b50240edd5d50bcac4a3523c",
+                "subject": "Merge pull request #61 from charly-vibes/beads/export-vampiro-mzw"
+              },
+              {
+                "committed_at": "2026-11-27T15:03:54Z",
+                "outcome": null,
+                "sha": "d7be1f59666aa45c65d8ddf0fa36d60033b55acf",
+                "subject": "beads: vampiro-mzw — retype task→bug, gate under 0vb.9, clean title"
+              },
+              {
+                "committed_at": "2026-11-27T15:00:01Z",
+                "outcome": null,
+                "sha": "00e09e6b45ffeccc18bbab41125046cc49e88fb1",
+                "subject": "beads: export — file vampiro-mzw (pretender skew recurrence 0.10→0.13)"
+              }
+            ],
+            "schema_version": "brief.v1",
+            "source_hash": "ac7a8f9ba9926ca2f76ba7d1a243782b19471fcc60316eb2b67f76cb4a209833",
+            "sources": [
+              {
+                "detail": null,
+                "name": "beads",
+                "observed_at": "2026-11-27T15:03:52Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "git",
+                "observed_at": "2026-11-27T22:30:56Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "openspec",
+                "observed_at": "2026-11-02T22:41:04.229444509Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "whisper",
+                "observed_at": "2026-11-27T15:10:41Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "curation",
+                "observed_at": "2026-11-18T21:12:08.788748788Z",
+                "staleness": "fresh",
+                "status": "present"
+              }
+            ],
+            "truncation": {
+              "applied": true,
+              "omitted_counts": {
+                "next": 2,
+                "recent": 195
+              }
+            },
+            "warnings": []
+          },
+          "envelope_kind": "ok",
+          "envelope_version": "0.1",
+          "hints": [],
+          "meta": {
+            "duration_ms": 0,
+            "request_id": null,
+            "tx": null
+          },
+          "ok": true,
+          "warnings": []
+        }
+      },
+      {
+        "name": "bd",
+        "observed_at": "2026-12-01T22:03:15.421142596+00:00",
+        "staleness": "stale",
+        "payload": [
+          {
+            "assignee": "Test",
+            "comment_count": 0,
+            "created_at": "2026-11-27T13:06:52Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:16:36Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-uiu",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Finding (from Agent Value Alignment audit, epic genesis-ntg)\n\nvampiro's current \"Why\" is an unfalsifiable aspiration:\n\n> \"cross-language codebases break at the seams — call, module, effect, law, retry, resource, and trust boundaries where two pieces look compatible but don't compose. Vampiro proves composition across those boundaries mechanically instead of hoping integration tests catch it.\"\n\nStrong problem statement, but no outcome amount, metric, or baseline — cannot be proven false (audit L1: PARTIAL).\n\n### Action\n\nRewrite the VP to fill every slot of the template:\n\n> **[TOOL]** will enable **[USER SEGMENT]** to **[OUTCOME VERB]** **[OUTCOME OBJECT]** by **[AMOUNT]** within **[TIMEFRAME]**, as measured by **[METRIC]**, compared to **[BASELINE]**.\n\n### Verbatim propagation\n\nOnce written, place it verbatim in:\n\n1. AGENTS.md — as the PRIMARY OBJECTIVE (Goal Sandwich top AND bottom)\n2. README.md — lead paragraph\n3. openspec/project.md — Purpose section (if present)\n4. Review agenda template — read aloud at opening\n\n### Acceptance criteria\n\n[ ] Falsifiable — every slot filled, can be proven false\n[ ] Verbose? Not important. Falsifiable? Non-negotiable.\n[ ] All 4 locations updated with the same verbatim text\n[ ] Kill criteria derived: metric threshold + date + named owner\n",
+            "estimated_minutes": 45,
+            "heartbeat_at": "2026-11-27T13:48:11Z",
+            "id": "vampiro-uiu",
+            "issue_type": "task",
+            "labels": [
+              "P1",
+              "afk",
+              "complexity:s"
+            ],
+            "lease_expires_at": "2026-11-27T13:53:11Z",
+            "metadata": {
+              "base_commit": "2b768293617bb07644a09eae66f5a43175875c71",
+              "files": "[\"README.md\",\"AGENTS.md\"]"
+            },
+            "notes": "Scope note (issue-review 2026-11-27): item 4 'Review agenda template — read aloud at opening' was copied from the wai-0qx0 template; no agenda template exists in this repo. If none is introduced, VP propagation is 3 locations (AGENTS.md, README.md, openspec/project.md).",
+            "owner": "test@test.com",
+            "priority": 1,
+            "started_at": "2026-11-27T13:48:11Z",
+            "status": "in_progress",
+            "title": "P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec",
+            "updated_at": "2026-11-27T13:48:11Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:10:04Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:17:06Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-0bt.7",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:10:05Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt.6",
+                "issue_id": "vampiro-0bt.7",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:10:04Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt",
+                "issue_id": "vampiro-0bt.7",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Part of vampiro-0bt (adopt kaya), blocked-by the publication child. Outcome: kaya pinned per fleet convention; duplicate hand-maintained docs retired.\n\n## Steps\n\n1. Pin `kaya = \"0.4.1\"` in `versions.ddl.toml` (§4 convention: installs pinned, never `latest`).\n2. Take the bootstrap child's inventory: enumerate hand-maintained docs duplicating ledger projections; retire or replace each with generated output. Every inventory item gets an explicit disposition (retired / kept with reason).\n3. Point the repo README/docs at the record workflow.\n\n## Must gate\n\n`versions.ddl.toml` contains the pin; inventory list fully dispositioned (zero unexamined duplicates).\n\n## Meter\n\n- `ddl doctor` / repo conformance check passes with the pin\n- disposition list complete in this ticket\n\n## Anti-goals\n\n- No `latest` installs.\n- No retiring docs that carry non-record content without migrating it first.\n",
+            "estimated_minutes": 30,
+            "id": "vampiro-0bt.7",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:s"
+            ],
+            "metadata": {
+              "base_commit": "7402bf125c58d4ec375c673b48153736237ddca1",
+              "files": "[\"versions.ddl.toml\",\"docs/\",\"README.md\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "vampiro-0bt",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
+            "updated_at": "2026-11-25T17:12:10Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:10:03Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:17:05Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-0bt.6",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:10:03Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt",
+                "issue_id": "vampiro-0bt.6",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-11-25T17:10:05Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt.5",
+                "issue_id": "vampiro-0bt.6",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 1,
+            "description": "Part of vampiro-0bt (adopt kaya), blocked-by the gates child. Outcome: generated research dossier in this repo's docs, built from the ledger.\n\n## Steps\n\n1. `kaya publish` output lands in docs/ under the document taxonomy (research map, brief, understanding, overview — pattern: charly-vibes/kaya docs/src @ v0.4.1).\n2. Link check walks the generated tree (pattern: charly-vibes/kaya scripts/check-links.py @ v0.4.1).\n3. The repo's existing docs build includes the generated pages.\n\n## Must gate\n\nDocs build succeeds with generated pages present; link check exits 0.\n\n## Meter\n\n- clean-tree `kaya build` twice → identical `.kaya/build-state.json` `content_hash` (digest-stable)\n- generated files are build outputs, not tracked hand-edits\n\n## Anti-goals\n\n- No hand-edits to generated files.\n- No per-repo renderer forks.\n",
+            "estimated_minutes": 60,
+            "id": "vampiro-0bt.6",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "metadata": {
+              "base_commit": "7402bf125c58d4ec375c673b48153736237ddca1",
+              "files": "[\"docs/\",\".kaya/\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "vampiro-0bt",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya publication: generated dossier in docs + link check",
+            "updated_at": "2026-11-25T17:12:10Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:10:02Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:17:05Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-0bt.5",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:10:02Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt",
+                "issue_id": "vampiro-0bt.5",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-11-25T17:10:04Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt.1",
+                "issue_id": "vampiro-0bt.5",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 1,
+            "description": "Part of vampiro-0bt (adopt kaya), blocked-by the bootstrap child. Outcome: the ledger stays in sync mechanically — `kaya check` green in CI.\n\n## Steps\n\n1. Record gates as pre-commit/pre-push hooks using this repo's existing hook manager (lefthook / ddl gates — follow repo convention, no new mechanism).\n2. CI: `kaya check` step + `record-lag` bound 60 commits (pattern: charly-vibes/kaya scripts/record-lag.py @ v0.4.1). Scheduled snapshot workflow must `git pull --rebase` then push in a retry loop — a bare cron `git push` raced interactive pushes in the kaya repo and forced two rebases during its v0.3.0.\n3. Regression suite: this repo's existing pipeline (its `just ci` / ci.yml) stays green with the gates added.\n\n## Must gate\n\nCI green with `kaya check` + `record-lag` active; corrupting the ledger (delete an event, rebuild stale) fails the gate.\n\n## Meter\n\n- two consecutive green CI runs on the gate PR\n- a deliberately stale ledger fails `record-lag` (negative test)\n\n## Anti-goals\n\n- No bypass env vars or path exclusions that silence the gate.\n- No scheduled push without the rebase-retry loop.\n",
+            "estimated_minutes": 60,
+            "id": "vampiro-0bt.5",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "metadata": {
+              "base_commit": "7402bf125c58d4ec375c673b48153736237ddca1",
+              "files": "[\"justfile\",\".github/workflows/ci.yml\",\".github/workflows/record.yml\",\"lefthook.yml\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "vampiro-0bt",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya record gates: hooks, CI parity, record-lag",
+            "updated_at": "2026-11-25T17:12:10Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:07:20Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:17:04Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-0bt.1",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:07:20Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0bt",
+                "issue_id": "vampiro-0bt.1",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "Part of vampiro-0bt (adopt kaya). Thin vertical slice: when this closes, the repo's research record exists as a kaya ledger and `kaya check` is green locally.\n\n## Steps\n\n1. Inventory the surfaces kaya will import — `openspec/changes/`, `.wai/projects/vampiro/`, `docs/`, plus anything repo-specific. Some may not exist; adapt the import set to what is present, never force.\n2. `kaya init`; seed the model from the inventory: Question -investigates-> Experiment, Hypothesis -predicts-> Experiment, Model -realizes-> Hypothesis; Sources pinned `path@commit` (pattern: charly-vibes/kaya `.kaya/seeds/*.jsonl` @ v0.4.1).\n3. Wire the capture recipe: `kaya import wai` + `kaya import git` (exclude `chore(record):` commits) + `kaya build`, serialized under `.kaya/capture.lock`, skipped on dirty tree (pattern: charly-vibes/kaya justfile:record-capture @ v0.4.1).\n4. Import, build, commit `.kaya/ledger.jsonl`.\n\n## Must gate\n\n`kaya check` exits 0 on the committed record.\n\n## Meter\n\n- `kaya check`\n- every step-1 inventoried surface path appears as a Source event in the ledger (grep ledger / `kaya status`)\n\n## Anti-goals\n\n- No seed-only ledger that skips importing a surface the inventory found.\n- No hand-edited projections (generated docs are build outputs).\n\n## Lane\n\nDesign/HITL: which Question/Hypothesis/Experiment define this repo is a judgment call — confirm the seed model with charly before committing the ledger.\n",
+            "estimated_minutes": 90,
+            "id": "vampiro-0bt.1",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design"
+            ],
+            "metadata": {
+              "base_commit": "7402bf125c58d4ec375c673b48153736237ddca1",
+              "files": "[\"justfile\",\".kaya/\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "vampiro-0bt",
+            "priority": 1,
+            "status": "open",
+            "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
+            "updated_at": "2026-11-25T17:12:09Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T16:54:10Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T14:15:54Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-0bt",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Why\n\nkaya compiles the artifacts a repo already produces (openspec changes, wai designs, git history) into an append-only event ledger (`.kaya/ledger.jsonl`, schema `kaya.event/v0`) and generates human-owned docs as projections (research map, brief, understanding, overview, handoff). Adopting it makes this repo's research/design/decision record event-sourced and verifiable instead of hand-maintained. Reference implementation: charly-vibes/kaya, dogfooded on itself since v0.1.0; all recipe/pattern citations below are pinned to tag **v0.4.1**.\n\n## Children (execute in order; each child is a closed ticket + commit boundary)\n\n1. vampiro-0bt.1 — Bootstrap: inventory, seed, capture recipe, `kaya check` green locally\n2. vampiro-0bt.5 — Gates: hooks, CI parity, record-lag (blocked-by vampiro-0bt.1)\n3. vampiro-0bt.6 — Publication: generated dossier in docs + link check (blocked-by vampiro-0bt.5)\n4. vampiro-0bt.7 — SSOT cutover: `versions.ddl.toml` pin + duplicate-doc retirement (blocked-by vampiro-0bt.6)\n\nThis epic is a decomposition container (complexity:xl): never claim it whole — claim a child.\n\n## Must gates (epic exit criteria)\n\n- `kaya check` green locally and in CI; `.kaya/ledger.jsonl` committed.\n- Idempotence meter: clean-tree `kaya build` twice → identical `.kaya/build-state.json` `content_hash`.\n- `record-lag` green at bound 60 commits (pattern: charly-vibes/kaya scripts/record-lag.py @ v0.4.1).\n- Coverage meter (the SSOT claim): every surface from the child-1 inventory (`openspec/changes/`, `.wai/projects/vampiro/` where present) appears as a Source event; the inventory is fully dispositioned in child 4.\n- Scheduled snapshot workflow yields to interactive pushes: `git pull --rebase` + retry (lesson from the kaya repo: a bare cron `git push` forced two rebases during its v0.3.0).\n",
+            "id": "vampiro-0bt",
+            "issue_type": "epic",
+            "labels": [
+              "complexity:xl"
+            ],
+            "metadata": {
+              "base_commit": "7402bf125c58d4ec375c673b48153736237ddca1",
+              "files": "[\"versions.ddl.toml\",\"justfile\",\".github/workflows/ci.yml\"]"
+            },
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Adopt kaya: research record as the single source of truth",
+            "updated_at": "2026-11-25T17:10:10Z"
+          },
+          {
+            "acceptance_criteria": "Approved properties implemented as deterministic, isolated tests; cargo test passes; existing proptest suite and product behavior unchanged; .hegel/ ignored; build/runtime recorded in the ticket; any discovered bugs have separate bug tickets.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:31:39Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-16T21:31:39Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-z0a",
+                "issue_id": "vampiro-9mf",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Follow the research ticket; do not add Hegel. Implement the approved properties with plain Rust tests or the existing proptest dependency, whichever the research recommends. Fix or red-test the unsupported-language and prover-input-cap defects. Keep vampiro-law's public API and MSRV 1.74 unchanged.",
+            "id": "vampiro-9mf",
+            "issue_type": "feature",
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement property tests (no Hegel)",
+            "updated_at": "2026-11-16T21:31:39Z"
+          },
+          {
+            "acceptance_criteria": "Scratchbook artifacts exist with per-property evidence; each property has an invariant, check mode, seam/generator plan, and predicted red/green status; the recommendation states whether/how to use Hegel in this repo; no production code or test changes in this ticket.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:31:38Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "Run the Antithesis research skill (antithesis-research) on this repo. Constraint from the suite evaluation: Hegel is not viable here — the runtime LawRunner cannot be driven by a harness-only TestCase, and the workspace declares MSRV 1.74 vs Hegel's 1.86. Scope instead: what can be property-tested with plain Rust/proptest inside crates/vampiro-law.\n\nBaseline candidates: (1) unsupported language yields explicit evidence, never an empty vec, (2) prover input is bounded to 10 KB, (3) aggregation partitions and classifies evidence, (4) generator honors the declared seed/case count. (1), (2), (4) are predicted false today.\n\nDeliverable: antithesis/scratchbook artifacts in this repo; per property: invariant, check mode, predicted red/green; recommendation on plain tests vs keeping proptest, and an explicit statement that Hegel is out of scope.",
+            "id": "vampiro-z0a",
+            "issue_type": "spike",
+            "notes": "Method: run the antithesis-research skill from https://github.com/antithesishq/antithesis-skills (read the skill before starting). Engine under evaluation: https://hegel.dev/ (crate hegeltest 0.52.7). Suite evaluation and property baseline: reports/hegel-eval-2026-11-16/README.md and antithesis/scratchbook/property-catalog.md in the charly superproject.",
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Research: Hegel property-based testing plan (antithesis-research)",
+            "updated_at": "2026-11-16T21:33:22Z"
+          },
+          {
+            "acceptance_criteria": "README contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T00:20:30Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-11-18T15:44:22Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-5vr",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Standard (authoritative, mandatory (ddl-managed)): https://github.com/charly-vibes/dulce-de-leche/blob/main/docs/standardization.md#51-readme-front-door-contract\n\nAudit (2026-11-15): 5/10. Quickstart uses the build output path, and the documented default mode contradicts `--help`.\n\nRepo-specific gaps:\n- `vampiro/README.md:75` says gate mode is the default; `vampiro check --help` says `[default: guidance]`.\n- Quickstart is `cargo build --release` + `./target/release/vampiro`; no installed-binary path or expected result.\n- No when-to-use vs `wild` (contracts/compatibility), `crua` (hardware cost), or `livin` (boundary values).\n- `prove` is a placeholder; README should say what is actually shipped.\n\nRequired changes:\n- [ ] Add `## When to use` with use bullets, 'use <sibling> instead' bullets, and the assumption the tool makes.\n- [ ] Make `## Quick start` install → first meaningful command → expected output.\n- [ ] Ensure `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and link it from the README first screen (an inline README-only FAQ does not satisfy §5.1).\n- [ ] Move repository-development recipes (`just …`, build-from-source) to `## Development`.\n- [ ] Fix broken relative README links (if any).\n- [ ] Align README and `--help` on the default mode, including the advisory lease requirement.\n- [ ] Add an installed-binary quickstart with expected output and a clear shipped/not-shipped list.\n\n\n\nContext: fleet README audit 2026-11-15 (45 repos); umbrella epic `charly-o1j`.\n\n## Sibling alternatives\n`wild` for contract compatibility, `crua` for hardware cost, `livin` for boundary values, integration tests for runtime behavior.\n\n## Scope notes\nFAQ requirement: §5.1 requires `docs/src/faq.md` or `docs/src/troubleshooting.md`; an inline README-only FAQ does not close it.\n\n## Acceptance (Meter)\nREADME contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.\n\n## Anti-goals\nAnti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "design": "Anti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "id": "vampiro-5vr",
+            "issue_type": "task",
+            "labels": [
+              "complexity:m",
+              "design",
+              "docs",
+              "readme",
+              "standard"
+            ],
+            "metadata": {
+              "base_commit": "3e4c61a4e6a9d08aa81735c86a0fb829810efc5c",
+              "files": [
+                "README.md",
+                "docs/src/index.md",
+                "docs/src/faq.md"
+              ]
+            },
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "docs: apply README front-door standard v0.4 (§5.1)",
+            "updated_at": "2026-11-16T11:53:03Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-27T14:58:53Z",
+            "dependencies": [
+              {
+                "created_at": "2026-11-27T15:03:45Z",
+                "created_by": "Test",
+                "depends_on_id": "vampiro-0vb.9",
+                "issue_id": "vampiro-mzw",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "id": "vampiro-mzw",
+            "issue_type": "bug",
+            "notes": "Parked 2026-11-27T15:15Z. Context: filed during CI-repair session; local pretender drift 0.10→0.13 false-failed ddl-pretender-gate (199 findings unknown to committed 0.10.0 baseline). Local re-pinned to 0.10.0 (cargo install pretender --version 0.10.0) and gate re-verified green (298 known, 0 new); something re-upgraded the binary ~2min after the first pin — concurrent vampiro-uiu session on same worktree is the suspect. Done: issue filed, typed bug, gated under vampiro-0vb.9, exported via PR #61 (merged, 5f4c43d). Safe to resume from: 5f4c43d, clean except vampiro-uiu's uncommitted VP edits (AGENTS.md, README.md, openspec/project.md, .genesis/tools.toml — not mine). Next: either enforce the pinned pretender version (versions.ddl.toml-driven install or pre-commit version check) or deliberately refresh baseline + CI pin for 0.13.",
+            "priority": 2,
+            "status": "open",
+            "title": "Pretender skew recurrence: local 0.10→0.13 false-fails ddl-pretender-gate vs 0.10.0 baseline",
+            "updated_at": "2026-11-27T15:10:31Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-02T19:06:23Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "ah check fails with 82 structural no-tests-declared findings: every .espectacular/<cap>/<scenario>.toml is a stub (id/description/archetype/status only, no [tests] table). Never passed since wired (DDL-d73); pre-commit ah-check + ddl-ah-check hooks therefore always bypassed. Fix: map each scenario to its verifying cargo test and declare it (playbook: ah explain no-tests-declared). Also: ah config tool_version 0.11.0 vs binary 0.12.0 drift (ah init refreshes). Consider ah doctor --enable cargo so declared tests can execute.",
+            "id": "vampiro-3h9",
+            "issue_type": "bug",
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Declare [tests] for 82 stub contract TOMLs (ah check no-tests-declared)",
+            "updated_at": "2026-11-02T19:25:48Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-02T20:12:37Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "syn 2.0.119 -> 3.0.3 fails compile (CI red on dependabot branch; syn 3 changed public APIs). Dependabot can't fix source breaks (precedent: git2 0.21 in PR #14). Migration work: audit syn usage in crates/vampiro-rust-frontend (extract.rs is the heavy consumer) against syn 3.0 changelog, fix breakage, then re-apply the bump. Keep on syn 2.x until then.",
+            "id": "vampiro-052",
+            "issue_type": "bug",
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "Migrate to syn 3.x (Dependabot PR #16 closed — source-breaking)",
+            "updated_at": "2026-11-02T20:13:10Z"
+          }
+        ]
+      },
+      {
+        "name": "git",
+        "observed_at": "2026-12-01T22:03:15.435183416+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "ahead": 0,
+          "behind": 0,
+          "branch": "main",
+          "dirty_files": 9,
+          "upstream_detail": null
+        }
+      },
+      {
+        "name": "openspec",
+        "observed_at": "2026-12-01T22:03:15.636301856+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "active_changes": 2,
+          "changes": [
+            {
+              "completedTasks": 27,
+              "lastModified": "2026-11-02T22:41:04.229Z",
+              "name": "add-python-clojure-julia-frontends",
+              "status": "complete",
+              "totalTasks": 27
+            },
+            {
+              "completedTasks": 0,
+              "lastModified": "2026-07-25T17:42:01.900Z",
+              "name": "add-law-and-proof-verification",
+              "status": "in-progress",
+              "totalTasks": 14
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

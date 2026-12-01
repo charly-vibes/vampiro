@@ -67,3 +67,9 @@ docs/src/release.md
 .ddl/doctor-cache.json
 .ddl/compatibility-cache.json
 .whisper/
+
+# tool data dirs (managed by `ddl init --gates`)
+
+# ddl: tracked beads export negates the global ignore (DDL-9kz.2)
+!.beads/
+.beads/embeddeddolt/
